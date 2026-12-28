@@ -14,6 +14,16 @@ document.documentElement.classList.add("js");
 
   var azHareket = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // ana sayfadayken logo ve "Ana Sayfa" bağlantıları adres değiştirmeden en üste çıkarır
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var bag = e.target.closest ? e.target.closest("a") : null;
+    if (!bag || bag.getAttribute("href") !== "/" || window.location.pathname !== "/") return;
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: azHareket ? "auto" : "smooth" });
+    try { history.replaceState(null, "", "/"); } catch (x) { /* önemsiz */ }
+  });
+
   function bilgileriYaz() {
     var tel = BILGILER.telefon.replace(/[^\d+]/g, "");
 

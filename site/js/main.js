@@ -3,6 +3,15 @@ document.documentElement.classList.add("js");
 (function () {
   "use strict";
 
+  // adres çubuğunda .html görünmesin
+  try {
+    var yol = window.location.pathname;
+    if (/\.html$/.test(yol)) {
+      var temiz = yol.replace(/(^|\/)index\.html$/, "$1").replace(/\.html$/, "");
+      history.replaceState(null, "", (temiz || "/") + window.location.search + window.location.hash);
+    }
+  } catch (e) { /* adres değişmezse sayfa yine çalışır */ }
+
   var azHareket = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function bilgileriYaz() {

@@ -1,0 +1,8 @@
+Yerel olarak barındırılan yazı tipleri
+
+Roboto Slab    - Copyright The Roboto Slab Project Authors (https://github.com/googlefonts/robotoslab)
+Source Sans 3  - Copyright 2010-2020 Adobe (http://www.adobe.com/), Source is a trademark of Adobe
+
+Lisans: SIL Open Font License 1.1 (https://openfontlicense.org)
+Kaynak: Google Fonts (fonts.google.com). Dosyalar latin ve latin-ext alt kümeleriyle woff2 olarak alınmıştır.
+Yazı tiplerinin kendi başına satılması dışında, ticari kullanım dahil kullanım, kopyalama ve dağıtım serbesttir.

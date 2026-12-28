@@ -1,0 +1,593 @@
+﻿[
+    {
+        "ad":  "Kamp Malzemeleri",
+        "slug":  "kamp-malzemeleri",
+        "alt":  [
+                    {
+                        "ad":  "Çadırlar",
+                        "slug":  "cadirlar"
+                    },
+                    {
+                        "ad":  "Uyku Tulumları",
+                        "slug":  "uyku-tulumlari"
+                    },
+                    {
+                        "ad":  "Çantalar",
+                        "slug":  "cantalar"
+                    },
+                    {
+                        "ad":  "Kamp Mutfağı",
+                        "slug":  "kamp-mutfagi"
+                    },
+                    {
+                        "ad":  "Şişme Ürünler ve Matlar",
+                        "slug":  "sisme-urunler-ve-matlar"
+                    },
+                    {
+                        "ad":  "Kamp Masası",
+                        "slug":  "kamp-masasi"
+                    },
+                    {
+                        "ad":  "Kamp Sandalyeleri",
+                        "slug":  "kamp-sandalyeleri"
+                    },
+                    {
+                        "ad":  "Kamp Taburesi",
+                        "slug":  "kamp-taburesi"
+                    }
+                ]
+    },
+    {
+        "ad":  "Balık Av Malzemeleri",
+        "slug":  "balik-av-malzemeleri",
+        "alt":  [
+                    {
+                        "ad":  "Olta Setleri",
+                        "slug":  "olta-setleri"
+                    },
+                    {
+                        "ad":  "Olta Makineleri",
+                        "slug":  "olta-makineleri",
+                        "alt":  [
+                                    {
+                                        "ad":  "Genel Kullanım Makineleri",
+                                        "slug":  "genel-kullanim-makineleri"
+                                    },
+                                    {
+                                        "ad":  "Spin Makineleri",
+                                        "slug":  "spin-makineleri"
+                                    },
+                                    {
+                                        "ad":  "LRF Makineleri",
+                                        "slug":  "lrf-makineleri"
+                                    },
+                                    {
+                                        "ad":  "Surf Makineleri",
+                                        "slug":  "surf-makineleri"
+                                    }
+                                ]
+                    },
+                    {
+                        "ad":  "Olta Kamışları",
+                        "slug":  "olta-kamislari",
+                        "alt":  [
+                                    {
+                                        "ad":  "Teleskopik Kamışlar",
+                                        "slug":  "teleskopik-kamislar"
+                                    },
+                                    {
+                                        "ad":  "LRF Kamışlar",
+                                        "slug":  "lrf-kamislar"
+                                    },
+                                    {
+                                        "ad":  "Spin Kamışlar",
+                                        "slug":  "spin-kamislar"
+                                    },
+                                    {
+                                        "ad":  "Surf Kamışlar",
+                                        "slug":  "surf-kamislar"
+                                    },
+                                    {
+                                        "ad":  "Tekne-Boat Kamışları",
+                                        "slug":  "tekne-boat-kamislari"
+                                    },
+                                    {
+                                        "ad":  "Jigging Kamışlar",
+                                        "slug":  "jigging-kamislar"
+                                    },
+                                    {
+                                        "ad":  "Halkasız Kamışlar",
+                                        "slug":  "halkasiz-kamislar"
+                                    }
+                                ]
+                    },
+                    {
+                        "ad":  "Olta Yedek Parçaları",
+                        "slug":  "olta-yedek-parcalari",
+                        "alt":  [
+                                    {
+                                        "ad":  "Makine Kolları",
+                                        "slug":  "makine-kollari"
+                                    },
+                                    {
+                                        "ad":  "Makine Telleri",
+                                        "slug":  "makine-telleri"
+                                    },
+                                    {
+                                        "ad":  "Makine Dişlisi",
+                                        "slug":  "makine-dislisi"
+                                    },
+                                    {
+                                        "ad":  "Misina Rulmanı",
+                                        "slug":  "misina-rulmani"
+                                    },
+                                    {
+                                        "ad":  "Kol Vidaları",
+                                        "slug":  "kol-vidalari"
+                                    },
+                                    {
+                                        "ad":  "Makine Fren Kapakları",
+                                        "slug":  "makine-fren-kapaklari"
+                                    },
+                                    {
+                                        "ad":  "Makine Yayları",
+                                        "slug":  "makine-yaylari"
+                                    },
+                                    {
+                                        "ad":  "Porselen Uçlar",
+                                        "slug":  "porselen-uclar"
+                                    },
+                                    {
+                                        "ad":  "Porselen Halkalar",
+                                        "slug":  "porselen-halkalar"
+                                    },
+                                    {
+                                        "ad":  "Halkasız Kamış Uçları",
+                                        "slug":  "halkasiz-kamis-uclari"
+                                    },
+                                    {
+                                        "ad":  "Surf Halkalar",
+                                        "slug":  "surf-halkalar"
+                                    },
+                                    {
+                                        "ad":  "Kamış Tapaları",
+                                        "slug":  "kamis-tapalari"
+                                    },
+                                    {
+                                        "ad":  "Dolgu Kamış Uçları",
+                                        "slug":  "dolgu-kamis-uclari"
+                                    },
+                                    {
+                                        "ad":  "Teleskopik Kamış Uçları",
+                                        "slug":  "teleskopik-kamis-uclari"
+                                    },
+                                    {
+                                        "ad":  "Surf Kamış Uçları",
+                                        "slug":  "surf-kamis-uclari"
+                                    }
+                                ]
+                    },
+                    {
+                        "ad":  "Hazır Takımlar - Çapariler",
+                        "slug":  "hazir-takimlar-capariler",
+                        "alt":  [
+                                    {
+                                        "ad":  "Hazır Takımlar",
+                                        "slug":  "hazir-takimlar"
+                                    },
+                                    {
+                                        "ad":  "Çapariler",
+                                        "slug":  "capariler"
+                                    }
+                                ]
+                    },
+                    {
+                        "ad":  "Balık Avı Aksesuarları",
+                        "slug":  "balik-avi-aksesuarlari",
+                        "alt":  [
+                                    {
+                                        "ad":  "Kovalar",
+                                        "slug":  "kovalar"
+                                    },
+                                    {
+                                        "ad":  "Sehpalar - Ayaklar",
+                                        "slug":  "sehpalar-ayaklar"
+                                    },
+                                    {
+                                        "ad":  "Fosforlar",
+                                        "slug":  "fosforlar"
+                                    },
+                                    {
+                                        "ad":  "Gripperlar",
+                                        "slug":  "gripperlar"
+                                    },
+                                    {
+                                        "ad":  "Ziller - Alarmlar",
+                                        "slug":  "ziller-alarmlar"
+                                    },
+                                    {
+                                        "ad":  "Bolie Aksesuarları",
+                                        "slug":  "bolie-aksesuarlari"
+                                    },
+                                    {
+                                        "ad":  "Çelik Teller",
+                                        "slug":  "celik-teller"
+                                    },
+                                    {
+                                        "ad":  "Stoperler",
+                                        "slug":  "stoperler"
+                                    }
+                                ]
+                    },
+                    {
+                        "ad":  "Sahteler - Kaşıklar - Yemler",
+                        "slug":  "sahteler-kasiklar-yemler",
+                        "alt":  [
+                                    {
+                                        "ad":  "Rapala - Maket Balıklar",
+                                        "slug":  "rapala-maket-baliklar"
+                                    },
+                                    {
+                                        "ad":  "Jigler",
+                                        "slug":  "jigler"
+                                    },
+                                    {
+                                        "ad":  "Kalamar Zokaları",
+                                        "slug":  "kalamar-zokalari"
+                                    },
+                                    {
+                                        "ad":  "Sasi Yemler",
+                                        "slug":  "sasi-yemler"
+                                    },
+                                    {
+                                        "ad":  "LRF Silikonları",
+                                        "slug":  "lrf-silikonlari"
+                                    },
+                                    {
+                                        "ad":  "Jig Headler",
+                                        "slug":  "jig-headler"
+                                    },
+                                    {
+                                        "ad":  "Lüfer Kaşıkları",
+                                        "slug":  "lufer-kasiklari"
+                                    },
+                                    {
+                                        "ad":  "Kilitli Kaşıklar",
+                                        "slug":  "kilitli-kasiklar"
+                                    },
+                                    {
+                                        "ad":  "Döner Kaşıklar",
+                                        "slug":  "doner-kasiklar"
+                                    },
+                                    {
+                                        "ad":  "Turna Kaşıkları",
+                                        "slug":  "turna-kasiklari"
+                                    },
+                                    {
+                                        "ad":  "Sazan Yemleri",
+                                        "slug":  "sazan-yemleri"
+                                    },
+                                    {
+                                        "ad":  "Zokalar",
+                                        "slug":  "zokalar"
+                                    },
+                                    {
+                                        "ad":  "Prizma Kaşıklar",
+                                        "slug":  "prizma-kasiklar"
+                                    }
+                                ]
+                    },
+                    {
+                        "ad":  "İğneler",
+                        "slug":  "igneler",
+                        "markalar":  [
+                                         "Pohu",
+                                         "Ryobi",
+                                         "İğnesan",
+                                         "VMC",
+                                         "Hayabusa",
+                                         "Maruto",
+                                         "Fiiish",
+                                         "Effe",
+                                         "Shogun",
+                                         "Mustad",
+                                         "Sea Horse",
+                                         "Mariner",
+                                         "Remixon",
+                                         "Shark",
+                                         "Star",
+                                         "Youvella",
+                                         "Crown",
+                                         "Roder",
+                                         "Fudo",
+                                         "Owner",
+                                         "BKK",
+                                         "Harbor",
+                                         "Meito"
+                                     ]
+                    },
+                    {
+                        "ad":  "Şamandıralar",
+                        "slug":  "samandiralar",
+                        "alt":  [
+                                    {
+                                        "ad":  "Zargana Topları",
+                                        "slug":  "zargana-toplari"
+                                    },
+                                    {
+                                        "ad":  "Pilli Şamandıralar",
+                                        "slug":  "pilli-samandiralar"
+                                    },
+                                    {
+                                        "ad":  "Plastik Şamandıralar",
+                                        "slug":  "plastik-samandiralar"
+                                    },
+                                    {
+                                        "ad":  "Tüplü Şamandıralar",
+                                        "slug":  "tuplu-samandiralar"
+                                    },
+                                    {
+                                        "ad":  "EVA Şamandıralar",
+                                        "slug":  "eva-samandiralar"
+                                    },
+                                    {
+                                        "ad":  "Sulu Şamandıralar",
+                                        "slug":  "sulu-samandiralar"
+                                    }
+                                ]
+                    },
+                    {
+                        "ad":  "Çantalar - Kutular",
+                        "slug":  "cantalar-kutular"
+                    },
+                    {
+                        "ad":  "Misinalar - İpler",
+                        "slug":  "misinalar-ipler",
+                        "alt":  [
+                                    {
+                                        "ad":  "İp Misinalar",
+                                        "slug":  "ip-misinalar"
+                                    },
+                                    {
+                                        "ad":  "Fluorocarbon Misinalar",
+                                        "slug":  "fluorocarbon-misinalar"
+                                    },
+                                    {
+                                        "ad":  "Monofilament Misinalar",
+                                        "slug":  "monofilament-misinalar"
+                                    },
+                                    {
+                                        "ad":  "Bobin Misinalar",
+                                        "slug":  "bobin-misinalar"
+                                    },
+                                    {
+                                        "ad":  "Çile - Poşet Misinalar",
+                                        "slug":  "cile-poset-misinalar"
+                                    }
+                                ]
+                    },
+                    {
+                        "ad":  "Fırdöndüler",
+                        "slug":  "firdonduler"
+                    },
+                    {
+                        "ad":  "Kurşunlar",
+                        "slug":  "kursunlar"
+                    },
+                    {
+                        "ad":  "Kepçe - Livar - Pinter",
+                        "slug":  "kepce-livar-pinter"
+                    }
+                ]
+    },
+    {
+        "ad":  "Kara Av Malzemeleri",
+        "slug":  "kara-av-malzemeleri",
+        "alt":  [
+                    {
+                        "ad":  "Av Tüfekleri",
+                        "slug":  "av-tufekleri"
+                    },
+                    {
+                        "ad":  "Av Fişekleri",
+                        "slug":  "av-fisekleri"
+                    },
+                    {
+                        "ad":  "Tüfek Harbileri",
+                        "slug":  "tufek-harbileri"
+                    },
+                    {
+                        "ad":  "Aksesuarlar",
+                        "slug":  "aksesuarlar"
+                    },
+                    {
+                        "ad":  "Silah Harbileri",
+                        "slug":  "silah-harbileri"
+                    },
+                    {
+                        "ad":  "Tüfek Kılıfları",
+                        "slug":  "tufek-kiliflari"
+                    },
+                    {
+                        "ad":  "Silah Kılıfları",
+                        "slug":  "silah-kiliflari"
+                    },
+                    {
+                        "ad":  "Fişeklikler",
+                        "slug":  "fiseklikler"
+                    },
+                    {
+                        "ad":  "Düdükler",
+                        "slug":  "dudukler"
+                    },
+                    {
+                        "ad":  "Askı Kayışları",
+                        "slug":  "aski-kayislari"
+                    },
+                    {
+                        "ad":  "Atış Kulaklıkları",
+                        "slug":  "atis-kulakliklari"
+                    },
+                    {
+                        "ad":  "Gözlükler",
+                        "slug":  "gozlukler"
+                    },
+                    {
+                        "ad":  "Silah Yağları",
+                        "slug":  "silah-yaglari"
+                    },
+                    {
+                        "ad":  "Çakılar - Bıçaklar",
+                        "slug":  "cakilar-bicaklar",
+                        "alt":  [
+                                    {
+                                        "ad":  "Çakılar",
+                                        "slug":  "cakilar"
+                                    },
+                                    {
+                                        "ad":  "Bıçaklar",
+                                        "slug":  "bicaklar"
+                                    },
+                                    {
+                                        "ad":  "Çok Fonksiyonlu Setler",
+                                        "slug":  "cok-fonksiyonlu-setler"
+                                    }
+                                ]
+                    },
+                    {
+                        "ad":  "Saçma - BB Çeşitleri",
+                        "slug":  "sacma-bb-cesitleri"
+                    },
+                    {
+                        "ad":  "CO2 Tüpleri",
+                        "slug":  "co2-tupleri"
+                    },
+                    {
+                        "ad":  "Yedek Parça Aksesuar",
+                        "slug":  "yedek-parca-aksesuar",
+                        "alt":  [
+                                    {
+                                        "ad":  "Yedek Şarjörler",
+                                        "slug":  "yedek-sarjorler"
+                                    },
+                                    {
+                                        "ad":  "Yedek Parçalar",
+                                        "slug":  "yedek-parcalar"
+                                    }
+                                ]
+                    },
+                    {
+                        "ad":  "Oklar - Yaylar - Sapanlar",
+                        "slug":  "oklar-yaylar-sapanlar",
+                        "alt":  [
+                                    {
+                                        "ad":  "Yaylar",
+                                        "slug":  "yaylar"
+                                    },
+                                    {
+                                        "ad":  "Sapanlar",
+                                        "slug":  "sapanlar"
+                                    }
+                                ]
+                    }
+                ]
+    },
+    {
+        "ad":  "Optik - Elektronik",
+        "slug":  "optik-elektronik",
+        "alt":  [
+                    {
+                        "ad":  "Fenerler",
+                        "slug":  "fenerler"
+                    },
+                    {
+                        "ad":  "El Dürbünleri",
+                        "slug":  "el-durbunleri"
+                    },
+                    {
+                        "ad":  "Tüfek Dürbünleri",
+                        "slug":  "tufek-durbunleri"
+                    },
+                    {
+                        "ad":  "Reddotlar",
+                        "slug":  "reddotlar"
+                    },
+                    {
+                        "ad":  "Lazerler",
+                        "slug":  "lazerler"
+                    },
+                    {
+                        "ad":  "Köpek Eğitim Cihazları",
+                        "slug":  "kopek-egitim-cihazlari"
+                    }
+                ]
+    },
+    {
+        "ad":  "Outdoor Giyim",
+        "slug":  "outdoor-giyim",
+        "alt":  [
+                    {
+                        "ad":  "Çizmeler - Tulumlar",
+                        "slug":  "cizmeler-tulumlar"
+                    },
+                    {
+                        "ad":  "Ayakkabılar - Botlar",
+                        "slug":  "ayakkabilar-botlar"
+                    },
+                    {
+                        "ad":  "Av Yelekleri",
+                        "slug":  "av-yelekleri"
+                    },
+                    {
+                        "ad":  "Tişört - Sweatshirt",
+                        "slug":  "tshirt-sweatshirt"
+                    },
+                    {
+                        "ad":  "Montlar - Kabanlar",
+                        "slug":  "montlar-kabanlar"
+                    },
+                    {
+                        "ad":  "Pantolonlar",
+                        "slug":  "pantolonlar"
+                    },
+                    {
+                        "ad":  "Yağmurluklar",
+                        "slug":  "yagmurluklar"
+                    },
+                    {
+                        "ad":  "Şapkalar",
+                        "slug":  "sapkalar"
+                    },
+                    {
+                        "ad":  "Eldivenler",
+                        "slug":  "eldivenler"
+                    },
+                    {
+                        "ad":  "Çoraplar",
+                        "slug":  "coraplar"
+                    },
+                    {
+                        "ad":  "Maskeler",
+                        "slug":  "maskeler"
+                    },
+                    {
+                        "ad":  "Termal İçlikler",
+                        "slug":  "termal-iclikler"
+                    },
+                    {
+                        "ad":  "Dizlikler",
+                        "slug":  "dizlikler"
+                    }
+                ]
+    },
+    {
+        "ad":  "Diğer Ürünler",
+        "slug":  "diger-urunler",
+        "alt":  [
+                    {
+                        "ad":  "Anahtarlık",
+                        "slug":  "anahtarlik"
+                    }
+                ]
+    }
+]

@@ -61,7 +61,6 @@ document.documentElement.classList.add("js");
       }
       el.textContent = deger;
       if (anahtar === "telefon" && tel) el.setAttribute("href", "tel:" + tel);
-      if (anahtar === "eposta") el.setAttribute("href", "mailto:" + deger);
     });
   }
 

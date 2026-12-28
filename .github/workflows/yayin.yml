@@ -3,6 +3,8 @@
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "0 1 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,9 +24,14 @@ jobs:
       url: ${{ steps.dagit.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sayfaları üret
+        run: node build/uret.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: dist
       - id: dagit
         uses: actions/deploy-pages@v4

@@ -44,12 +44,12 @@
     var yazi = document.createElement("p");
     yazi.appendChild(document.createTextNode("Bu sitede yalnızca zorunlu teknik depolama kullanılır; izleme veya reklam çerezi yoktur. Ayrıntılar için "));
     var a1 = document.createElement("a");
-    a1.setAttribute("href", "cerez-politikasi.html");
+    a1.setAttribute("href", "/cerez-politikasi");
     a1.textContent = "Çerez Politikası";
     yazi.appendChild(a1);
     yazi.appendChild(document.createTextNode(" ve "));
     var a2 = document.createElement("a");
-    a2.setAttribute("href", "kvkk.html");
+    a2.setAttribute("href", "/kvkk");
     a2.textContent = "KVKK Aydınlatma Metni";
     yazi.appendChild(a2);
     yazi.appendChild(document.createTextNode("."));

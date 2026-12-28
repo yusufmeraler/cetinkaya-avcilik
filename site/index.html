@@ -15,10 +15,10 @@
   <meta property="og:title" content="Çetinkaya Avcılık | Av, Balık, Kamp ve Outdoor">
   <meta property="og:description" content="Av, balık, kamp ve outdoor malzemeleri. Ürünler için bizimle iletişime geçin.">
   <meta property="og:image" content="https://www.cetinkayaavcilik.store/assets/img/opt/hero-tufek.jpg">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/bilgiler.js" defer></script>
-  <script src="js/main.js" defer></script>
-  <script src="js/cerez.js" defer></script>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/bilgiler.js" defer></script>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/cerez.js" defer></script>
 </head>
 <body>
   <a class="atla" href="#icerik">Ana içeriğe geç</a>
@@ -49,11 +49,11 @@
         <ul class="menu__liste">
           <li><a href="#ust">Ana Sayfa</a></li>
           <li><a href="#kategoriler">Kategoriler</a></li>
-          <li><a href="urunler.html">Ürünler</a></li>
+          <li><a href="/urunler">Ürünler</a></li>
           <li><a href="#neden">Hakkımızda</a></li>
           <li><a href="#iletisim">İletişim</a></li>
         </ul>
-        <form class="arama" role="search" action="urunler.html" method="get">
+        <form class="arama" role="search" action="/urunler" method="get">
           <label class="gorunmez" for="arama-kutu">Ürün ara</label>
           <input id="arama-kutu" name="ara" type="search" placeholder="Ürün ara" autocomplete="off" maxlength="60">
           <button type="submit" aria-label="Ara">
@@ -68,37 +68,37 @@
     <section class="hero" id="ust" aria-roledescription="carousel" aria-label="Öne çıkanlar">
       <div class="hero__slaytlar">
         <article class="slayt aktif" aria-roledescription="slayt" aria-label="1 / 3">
-          <img src="assets/img/opt/hero-tufek.jpg" width="1920" height="1280" alt="Av tüfeğiyle nişan alan avcı" fetchpriority="high">
+          <img src="/assets/img/opt/hero-tufek.jpg" width="1920" height="1280" alt="Av tüfeğiyle nişan alan avcı" fetchpriority="high">
           <div class="kap slayt__yazi">
             <p class="ust-baslik">Sezona hazırlık</p>
             <h1>Av sezonuna doğru ekipmanla çıkın</h1>
             <p>Fişekten kulaklığa, optikten giyime kadar avcının ihtiyaç duyduğu ürünler bir arada.</p>
             <div class="dugme-grup">
-              <a class="dugme dugme--vurgu" href="urunler.html">Ürünleri incele</a>
+              <a class="dugme dugme--vurgu" href="/urunler">Ürünleri incele</a>
               <a class="dugme dugme--cerceve" href="#iletisim">Bize ulaş</a>
             </div>
           </div>
         </article>
         <article class="slayt" aria-roledescription="slayt" aria-label="2 / 3" aria-hidden="true">
-          <img src="assets/img/opt/hero-kamp.jpg" width="1920" height="1280" alt="Ormanda kurulmuş kamp alanı, çadır, sandalyeler ve gaz lambası">
+          <img src="/assets/img/opt/hero-kamp.jpg" width="1920" height="1280" alt="Ormanda kurulmuş kamp alanı, çadır, sandalyeler ve gaz lambası">
           <div class="kap slayt__yazi">
             <p class="ust-baslik">Kamp ve outdoor</p>
             <h2>Doğada geçecek günler için çadır, uyku tulumu ve daha fazlası</h2>
             <p>Hafta sonu kampından uzun avlara kadar, yanınıza alacağınız malzemeyi birlikte seçelim.</p>
             <div class="dugme-grup">
-              <a class="dugme dugme--vurgu" href="urunler.html">Ürünleri incele</a>
+              <a class="dugme dugme--vurgu" href="/urunler">Ürünleri incele</a>
               <a class="dugme dugme--cerceve" href="#iletisim">Bize ulaş</a>
             </div>
           </div>
         </article>
         <article class="slayt" aria-roledescription="slayt" aria-label="3 / 3" aria-hidden="true">
-          <img src="assets/img/opt/hero-balik.jpg" width="1920" height="1280" alt="Nehirde olta makinesiyle balık tutan kişi">
+          <img src="/assets/img/opt/hero-balik.jpg" width="1920" height="1280" alt="Nehirde olta makinesiyle balık tutan kişi">
           <div class="kap slayt__yazi">
             <p class="ust-baslik">Balık avcılığı</p>
             <h2>Olta makinesi, misina, yem ve iğne bir arada</h2>
             <p>Spin, surf ve baitrunner makineler ile günlük ihtiyaç malzemeleri.</p>
             <div class="dugme-grup">
-              <a class="dugme dugme--vurgu" href="urunler.html">Ürünleri incele</a>
+              <a class="dugme dugme--vurgu" href="/urunler">Ürünleri incele</a>
               <a class="dugme dugme--cerceve" href="#iletisim">Bize ulaş</a>
             </div>
           </div>
@@ -124,24 +124,24 @@
         </div>
 
         <ul class="kategori-izgara" data-liste="ana-kategoriler">
-          <li><a class="kategori-kutu" href="urunler.html?kategori=av-tufekleri" data-kategori="av-tufekleri"><img src="assets/img/icon/cetinkaya-avcilik-av-tufekleri.png" width="128" height="128" alt="" loading="lazy"><span>Av Tüfekleri</span></a></li>
-          <li><a class="kategori-kutu" href="urunler.html?kategori=av-fisekleri" data-kategori="av-fisekleri"><img src="assets/img/icon/cetinkaya-avcilik-av-fisegi.png" width="512" height="512" alt="" loading="lazy"><span>Av Fişekleri</span></a></li>
-          <li><a class="kategori-kutu" href="urunler.html?kategori=kara-av-malzemeleri" data-kategori="kara-av-malzemeleri"><img src="assets/img/icon/cetinkaya-avcilik-kara-avciligi.png" width="128" height="128" alt="" loading="lazy"><span>Kara Av Malzemeleri</span></a></li>
-          <li><a class="kategori-kutu" href="urunler.html?kategori=balik-av-malzemeleri" data-kategori="balik-av-malzemeleri"><img src="assets/img/icon/cetinkaya-avcilik-balik-avciligi.png" width="128" height="128" alt="" loading="lazy"><span>Balık Av Malzemeleri</span></a></li>
-          <li><a class="kategori-kutu" href="urunler.html?kategori=kamp-malzemeleri" data-kategori="kamp-malzemeleri"><img src="assets/img/icon/cetinkaya-avcilik-kamp-ve-outdoor.png" width="128" height="128" alt="" loading="lazy"><span>Kamp Malzemeleri</span></a></li>
-          <li><a class="kategori-kutu" href="urunler.html?kategori=cakilar-bicaklar" data-kategori="cakilar-bicaklar"><img src="assets/img/icon/cetinkaya-avcilik-caki-ve-bicak.png" width="128" height="128" alt="" loading="lazy"><span>Çakılar - Bıçaklar</span></a></li>
-          <li><a class="kategori-kutu" href="urunler.html?kategori=outdoor-giyim" data-kategori="outdoor-giyim"><img src="assets/img/icon/cetinkaya-avcilik-giyim.png" width="128" height="128" alt="" loading="lazy"><span>Outdoor Giyim</span></a></li>
-          <li><a class="kategori-kutu kategori-kutu--hepsi" href="urunler.html"><span>Tüm ürünler</span><span class="ok" aria-hidden="true">&rarr;</span></a></li>
+          <li><a class="kategori-kutu" href="/urunler/av-tufekleri" data-kategori="av-tufekleri"><img src="/assets/img/icon/cetinkaya-avcilik-av-tufekleri.png" width="128" height="128" alt="" loading="lazy"><span>Av Tüfekleri</span></a></li>
+          <li><a class="kategori-kutu" href="/urunler/av-fisekleri" data-kategori="av-fisekleri"><img src="/assets/img/icon/cetinkaya-avcilik-av-fisegi.png" width="512" height="512" alt="" loading="lazy"><span>Av Fişekleri</span></a></li>
+          <li><a class="kategori-kutu" href="/urunler/kara-av-malzemeleri" data-kategori="kara-av-malzemeleri"><img src="/assets/img/icon/cetinkaya-avcilik-kara-avciligi.png" width="128" height="128" alt="" loading="lazy"><span>Kara Av Malzemeleri</span></a></li>
+          <li><a class="kategori-kutu" href="/urunler/balik-av-malzemeleri" data-kategori="balik-av-malzemeleri"><img src="/assets/img/icon/cetinkaya-avcilik-balik-avciligi.png" width="128" height="128" alt="" loading="lazy"><span>Balık Av Malzemeleri</span></a></li>
+          <li><a class="kategori-kutu" href="/urunler/kamp-malzemeleri" data-kategori="kamp-malzemeleri"><img src="/assets/img/icon/cetinkaya-avcilik-kamp-ve-outdoor.png" width="128" height="128" alt="" loading="lazy"><span>Kamp Malzemeleri</span></a></li>
+          <li><a class="kategori-kutu" href="/urunler/cakilar-bicaklar" data-kategori="cakilar-bicaklar"><img src="/assets/img/icon/cetinkaya-avcilik-caki-ve-bicak.png" width="128" height="128" alt="" loading="lazy"><span>Çakılar - Bıçaklar</span></a></li>
+          <li><a class="kategori-kutu" href="/urunler/outdoor-giyim" data-kategori="outdoor-giyim"><img src="/assets/img/icon/cetinkaya-avcilik-giyim.png" width="128" height="128" alt="" loading="lazy"><span>Outdoor Giyim</span></a></li>
+          <li><a class="kategori-kutu kategori-kutu--hepsi" href="/urunler"><span>Tüm ürünler</span><span class="ok" aria-hidden="true">&rarr;</span></a></li>
         </ul>
 
         <h3 class="alt-baslik">Diğer kategoriler</h3>
         <ul class="kategori-mozaik" data-liste="diger-kategoriler">
-          <li class="m1"><a href="urunler.html?kategori=aksesuarlar" data-kategori="aksesuarlar"><span>Aksesuarlar</span><small>Atış kulaklığı, gözlük, taktik ürünler</small><img src="assets/img/opt/kat-aksesuar.jpg" width="540" height="540" alt="Peltor atış kulaklığı" loading="lazy"></a></li>
-          <li class="m2"><a href="urunler.html?kategori=optik-elektronik" data-kategori="optik-elektronik"><span>Optik - Elektronik</span><small>Dürbün, nişangâh, fener</small><img src="assets/img/opt/kat-optik.jpg" width="540" height="540" alt="Barska red dot nişangâh" loading="lazy"></a></li>
-          <li class="m3"><a href="urunler.html?kategori=co2-tupleri" data-kategori="co2-tupleri"><span>CO2 Tüpleri</span><small>CO2 tüpü ve gaz</small><img src="assets/img/opt/kat-havali.jpg" width="540" height="540" alt="Umarex Elite Force green gas" loading="lazy"></a></li>
-          <li class="m4"><a href="urunler.html?kategori=olta-kamislari" data-kategori="olta-kamislari"><span>Olta Kamışları</span><small>Spin, surf, teleskopik</small><img src="assets/img/opt/kat-olta.jpg" width="540" height="540" alt="SPRO spin olta kamışı" loading="lazy"></a></li>
-          <li class="m5"><a href="urunler.html?kategori=silah-kiliflari" data-kategori="silah-kiliflari"><span>Silah Kılıfları</span><small>Tabanca kılıfı ve taşıma</small><img src="assets/img/opt/kat-tabanca.jpg" width="540" height="540" alt="Amomax tabanca kılıfı" loading="lazy"></a></li>
-          <li class="m6"><a href="urunler.html?kategori=aski-kayislari" data-kategori="aski-kayislari"><span>Askı Kayışları</span><small>Kayış, düdük, fişeklik</small><img src="assets/img/opt/kat-kara-avi.jpg" width="540" height="540" alt="Yeşilbaş ördek mühresi" loading="lazy"></a></li>
+          <li class="m1"><a href="/urunler/aksesuarlar" data-kategori="aksesuarlar"><span>Aksesuarlar</span><small>Atış kulaklığı, gözlük, taktik ürünler</small><img src="/assets/img/opt/kat-aksesuar.jpg" width="540" height="540" alt="Peltor atış kulaklığı" loading="lazy"></a></li>
+          <li class="m2"><a href="/urunler/optik-elektronik" data-kategori="optik-elektronik"><span>Optik - Elektronik</span><small>Dürbün, nişangâh, fener</small><img src="/assets/img/opt/kat-optik.jpg" width="540" height="540" alt="Barska red dot nişangâh" loading="lazy"></a></li>
+          <li class="m3"><a href="/urunler/co2-tupleri" data-kategori="co2-tupleri"><span>CO2 Tüpleri</span><small>CO2 tüpü ve gaz</small><img src="/assets/img/opt/kat-havali.jpg" width="540" height="540" alt="Umarex Elite Force green gas" loading="lazy"></a></li>
+          <li class="m4"><a href="/urunler/olta-kamislari" data-kategori="olta-kamislari"><span>Olta Kamışları</span><small>Spin, surf, teleskopik</small><img src="/assets/img/opt/kat-olta.jpg" width="540" height="540" alt="SPRO spin olta kamışı" loading="lazy"></a></li>
+          <li class="m5"><a href="/urunler/silah-kiliflari" data-kategori="silah-kiliflari"><span>Silah Kılıfları</span><small>Tabanca kılıfı ve taşıma</small><img src="/assets/img/opt/kat-tabanca.jpg" width="540" height="540" alt="Amomax tabanca kılıfı" loading="lazy"></a></li>
+          <li class="m6"><a href="/urunler/aski-kayislari" data-kategori="aski-kayislari"><span>Askı Kayışları</span><small>Kayış, düdük, fişeklik</small><img src="/assets/img/opt/kat-kara-avi.jpg" width="540" height="540" alt="Yeşilbaş ördek mühresi" loading="lazy"></a></li>
         </ul>
       </div>
     </section>
@@ -158,60 +158,60 @@
 
         <ul class="urun-izgara" data-liste="one-cikan-urunler">
           <li class="urun-kart" data-urun="remington-premier-steel-12-ga-28g" data-kategori="av-fisekleri">
-            <a class="urun-kart__gorsel" href="urun.html?urun=remington-premier-steel-12-ga-28g"><img src="assets/img/opt/urun-remington-premier-steel.jpg" width="540" height="540" alt="Remington Premier Steel 12 kalibre av fişeği kutusu" loading="lazy"></a>
+            <a class="urun-kart__gorsel" href="/urun/remington-premier-steel-12-ga-28g"><img src="/assets/img/opt/urun-remington-premier-steel.jpg" width="540" height="540" alt="Remington Premier Steel 12 kalibre av fişeği kutusu" loading="lazy"></a>
             <span class="etiket">Av Fişekleri</span>
-            <h3 class="urun-kart__ad"><a href="urun.html?urun=remington-premier-steel-12-ga-28g">Remington Premier Steel 12 Cal 28 g</a></h3>
+            <h3 class="urun-kart__ad"><a href="/urun/remington-premier-steel-12-ga-28g">Remington Premier Steel 12 Cal 28 g</a></h3>
             <p class="urun-kart__fiyat">Fiyat için arayın</p>
-            <a class="urun-kart__link" href="urun.html?urun=remington-premier-steel-12-ga-28g">İncele</a>
+            <a class="urun-kart__link" href="/urun/remington-premier-steel-12-ga-28g">İncele</a>
           </li>
           <li class="urun-kart" data-urun="barska-blackhawk-10x42wp-clam-yesil-lens-durbun" data-kategori="el-durbunleri">
-            <a class="urun-kart__gorsel" href="urun.html?urun=barska-blackhawk-10x42wp-clam-yesil-lens-durbun"><img src="assets/img/opt/urun-barska-blackhawk.jpg" width="540" height="540" alt="Barska Blackhawk 10x42 su geçirmez dürbün" loading="lazy"></a>
+            <a class="urun-kart__gorsel" href="/urun/barska-blackhawk-10x42wp-clam-yesil-lens-durbun"><img src="/assets/img/opt/urun-barska-blackhawk.jpg" width="540" height="540" alt="Barska Blackhawk 10x42 su geçirmez dürbün" loading="lazy"></a>
             <span class="etiket">El Dürbünleri</span>
-            <h3 class="urun-kart__ad"><a href="urun.html?urun=barska-blackhawk-10x42wp-clam-yesil-lens-durbun">Barska Blackhawk 10x42 WP Dürbün</a></h3>
+            <h3 class="urun-kart__ad"><a href="/urun/barska-blackhawk-10x42wp-clam-yesil-lens-durbun">Barska Blackhawk 10x42 WP Dürbün</a></h3>
             <p class="urun-kart__fiyat">Fiyat için arayın</p>
-            <a class="urun-kart__link" href="urun.html?urun=barska-blackhawk-10x42wp-clam-yesil-lens-durbun">İncele</a>
+            <a class="urun-kart__link" href="/urun/barska-blackhawk-10x42wp-clam-yesil-lens-durbun">İncele</a>
           </li>
           <li class="urun-kart" data-urun="peltor-3m-x2-basbantli-30-db-atis-kulakligi" data-kategori="atis-kulakliklari">
-            <a class="urun-kart__gorsel" href="urun.html?urun=peltor-3m-x2-basbantli-30-db-atis-kulakligi"><img src="assets/img/opt/urun-peltor-x2.jpg" width="540" height="540" alt="Peltor 3M X2 baş bantlı atış kulaklığı" loading="lazy"></a>
+            <a class="urun-kart__gorsel" href="/urun/peltor-3m-x2-basbantli-30-db-atis-kulakligi"><img src="/assets/img/opt/urun-peltor-x2.jpg" width="540" height="540" alt="Peltor 3M X2 baş bantlı atış kulaklığı" loading="lazy"></a>
             <span class="etiket">Aksesuarlar</span>
-            <h3 class="urun-kart__ad"><a href="urun.html?urun=peltor-3m-x2-basbantli-30-db-atis-kulakligi">Peltor 3M X2 Başbantlı Atış Kulaklığı</a></h3>
+            <h3 class="urun-kart__ad"><a href="/urun/peltor-3m-x2-basbantli-30-db-atis-kulakligi">Peltor 3M X2 Başbantlı Atış Kulaklığı</a></h3>
             <p class="urun-kart__fiyat">Fiyat için arayın</p>
-            <a class="urun-kart__link" href="urun.html?urun=peltor-3m-x2-basbantli-30-db-atis-kulakligi">İncele</a>
+            <a class="urun-kart__link" href="/urun/peltor-3m-x2-basbantli-30-db-atis-kulakligi">İncele</a>
           </li>
           <li class="urun-kart" data-urun="peltor-3m-securefit-202-af-gri-atis-gozlugu" data-kategori="gozlukler">
-            <a class="urun-kart__gorsel" href="urun.html?urun=peltor-3m-securefit-202-af-gri-atis-gozlugu"><img src="assets/img/opt/urun-peltor-securefit.jpg" width="540" height="540" alt="Peltor 3M SecureFit 202 gri atış gözlüğü" loading="lazy"></a>
+            <a class="urun-kart__gorsel" href="/urun/peltor-3m-securefit-202-af-gri-atis-gozlugu"><img src="/assets/img/opt/urun-peltor-securefit.jpg" width="540" height="540" alt="Peltor 3M SecureFit 202 gri atış gözlüğü" loading="lazy"></a>
             <span class="etiket">Aksesuarlar</span>
-            <h3 class="urun-kart__ad"><a href="urun.html?urun=peltor-3m-securefit-202-af-gri-atis-gozlugu">Peltor 3M SecureFit 202 Gri Atış Gözlüğü</a></h3>
+            <h3 class="urun-kart__ad"><a href="/urun/peltor-3m-securefit-202-af-gri-atis-gozlugu">Peltor 3M SecureFit 202 Gri Atış Gözlüğü</a></h3>
             <p class="urun-kart__fiyat">Fiyat için arayın</p>
-            <a class="urun-kart__link" href="urun.html?urun=peltor-3m-securefit-202-af-gri-atis-gozlugu">İncele</a>
+            <a class="urun-kart__link" href="/urun/peltor-3m-securefit-202-af-gri-atis-gozlugu">İncele</a>
           </li>
           <li class="urun-kart" data-urun="dft-vega-4000-spin-olta-makinesi-7-1-bb" data-kategori="olta-makineleri">
-            <a class="urun-kart__gorsel" href="urun.html?urun=dft-vega-4000-spin-olta-makinesi-7-1-bb"><img src="assets/img/opt/urun-dft-vega-4000.jpg" width="540" height="540" alt="DFT Vega 4000 spin olta makinesi" loading="lazy"></a>
+            <a class="urun-kart__gorsel" href="/urun/dft-vega-4000-spin-olta-makinesi-7-1-bb"><img src="/assets/img/opt/urun-dft-vega-4000.jpg" width="540" height="540" alt="DFT Vega 4000 spin olta makinesi" loading="lazy"></a>
             <span class="etiket">Olta Makineleri</span>
-            <h3 class="urun-kart__ad"><a href="urun.html?urun=dft-vega-4000-spin-olta-makinesi-7-1-bb">DFT Vega 4000 Spin Olta Makinesi</a></h3>
+            <h3 class="urun-kart__ad"><a href="/urun/dft-vega-4000-spin-olta-makinesi-7-1-bb">DFT Vega 4000 Spin Olta Makinesi</a></h3>
             <p class="urun-kart__fiyat">Fiyat için arayın</p>
-            <a class="urun-kart__link" href="urun.html?urun=dft-vega-4000-spin-olta-makinesi-7-1-bb">İncele</a>
+            <a class="urun-kart__link" href="/urun/dft-vega-4000-spin-olta-makinesi-7-1-bb">İncele</a>
           </li>
           <li class="urun-kart" data-urun="dft-3-kisilik-oto-cift-kat-gri-cadir" data-kategori="cadirlar">
-            <a class="urun-kart__gorsel" href="urun.html?urun=dft-3-kisilik-oto-cift-kat-gri-cadir"><img src="assets/img/opt/urun-dft-cadir.jpg" width="540" height="540" alt="DFT 3 kişilik otomatik çift kat çadır" loading="lazy"></a>
+            <a class="urun-kart__gorsel" href="/urun/dft-3-kisilik-oto-cift-kat-gri-cadir"><img src="/assets/img/opt/urun-dft-cadir.jpg" width="540" height="540" alt="DFT 3 kişilik otomatik çift kat çadır" loading="lazy"></a>
             <span class="etiket">Çadırlar</span>
-            <h3 class="urun-kart__ad"><a href="urun.html?urun=dft-3-kisilik-oto-cift-kat-gri-cadir">DFT 3 Kişilik Otomatik Çift Kat Çadır</a></h3>
+            <h3 class="urun-kart__ad"><a href="/urun/dft-3-kisilik-oto-cift-kat-gri-cadir">DFT 3 Kişilik Otomatik Çift Kat Çadır</a></h3>
             <p class="urun-kart__fiyat">Fiyat için arayın</p>
-            <a class="urun-kart__link" href="urun.html?urun=dft-3-kisilik-oto-cift-kat-gri-cadir">İncele</a>
+            <a class="urun-kart__link" href="/urun/dft-3-kisilik-oto-cift-kat-gri-cadir">İncele</a>
           </li>
           <li class="urun-kart" data-urun="deerhunter-strike-teflon-koyu-yesil-uzun-mont-50" data-kategori="montlar-kabanlar">
-            <a class="urun-kart__gorsel" href="urun.html?urun=deerhunter-strike-teflon-koyu-yesil-uzun-mont-50"><img src="assets/img/opt/urun-deerhunter-mont.jpg" width="540" height="540" alt="Deerhunter Strike teflon koyu yeşil uzun mont" loading="lazy"></a>
+            <a class="urun-kart__gorsel" href="/urun/deerhunter-strike-teflon-koyu-yesil-uzun-mont-50"><img src="/assets/img/opt/urun-deerhunter-mont.jpg" width="540" height="540" alt="Deerhunter Strike teflon koyu yeşil uzun mont" loading="lazy"></a>
             <span class="etiket">Montlar - Kabanlar</span>
-            <h3 class="urun-kart__ad"><a href="urun.html?urun=deerhunter-strike-teflon-koyu-yesil-uzun-mont-50">Deerhunter Strike Teflon Uzun Mont</a></h3>
+            <h3 class="urun-kart__ad"><a href="/urun/deerhunter-strike-teflon-koyu-yesil-uzun-mont-50">Deerhunter Strike Teflon Uzun Mont</a></h3>
             <p class="urun-kart__fiyat">Fiyat için arayın</p>
-            <a class="urun-kart__link" href="urun.html?urun=deerhunter-strike-teflon-koyu-yesil-uzun-mont-50">İncele</a>
+            <a class="urun-kart__link" href="/urun/deerhunter-strike-teflon-koyu-yesil-uzun-mont-50">İncele</a>
           </li>
           <li class="urun-kart" data-urun="dft-discovery-aluminyum-askeri-pusula" data-kategori="aksesuarlar">
-            <a class="urun-kart__gorsel" href="urun.html?urun=dft-discovery-aluminyum-askeri-pusula"><img src="assets/img/opt/urun-dft-pusula.jpg" width="540" height="540" alt="DFT Discovery alüminyum askeri pusula" loading="lazy"></a>
+            <a class="urun-kart__gorsel" href="/urun/dft-discovery-aluminyum-askeri-pusula"><img src="/assets/img/opt/urun-dft-pusula.jpg" width="540" height="540" alt="DFT Discovery alüminyum askeri pusula" loading="lazy"></a>
             <span class="etiket">Aksesuarlar</span>
-            <h3 class="urun-kart__ad"><a href="urun.html?urun=dft-discovery-aluminyum-askeri-pusula">DFT Discovery Alüminyum Askeri Pusula</a></h3>
+            <h3 class="urun-kart__ad"><a href="/urun/dft-discovery-aluminyum-askeri-pusula">DFT Discovery Alüminyum Askeri Pusula</a></h3>
             <p class="urun-kart__fiyat">Fiyat için arayın</p>
-            <a class="urun-kart__link" href="urun.html?urun=dft-discovery-aluminyum-askeri-pusula">İncele</a>
+            <a class="urun-kart__link" href="/urun/dft-discovery-aluminyum-askeri-pusula">İncele</a>
           </li>
         </ul>
       </div>
@@ -219,7 +219,7 @@
 
     <section class="bant belirsin" aria-label="Öne çıkan gruplar">
       <div class="bant__satir">
-        <div class="bant__foto"><img src="assets/img/opt/bant-fisek.jpg" width="809" height="1000" alt="Tüfek, av fişekleri ve eski bir dürbün bir deri üzerinde" loading="lazy"></div>
+        <div class="bant__foto"><img src="/assets/img/opt/bant-fisek.jpg" width="809" height="1000" alt="Tüfek, av fişekleri ve eski bir dürbün bir deri üzerinde" loading="lazy"></div>
         <div class="bant__yazi">
           <p class="ust-baslik">Av fişekleri</p>
           <h2>12, 16 ve 20 kalibre fişekler</h2>
@@ -229,12 +229,12 @@
         </div>
       </div>
       <div class="bant__satir bant__satir--ters">
-        <div class="bant__foto"><img src="assets/img/opt/bant-kara-avi.jpg" width="662" height="1000" alt="Çifte tüfeği açarak boş kovanı çıkaran avcı" loading="lazy"></div>
+        <div class="bant__foto"><img src="/assets/img/opt/bant-kara-avi.jpg" width="662" height="1000" alt="Çifte tüfeği açarak boş kovanı çıkaran avcı" loading="lazy"></div>
         <div class="bant__yazi">
           <p class="ust-baslik">Kara avcılığı</p>
           <h2>Sahada işinize yarayacak yardımcı malzemeler</h2>
           <p>Ördek ve kaz mühreleri, pusula, tüfek askı kayışı, atış kulaklığı ve gözlüğü. Av öncesi eksik kalan ne varsa birlikte tamamlayalım.</p>
-          <a class="dugme dugme--vurgu" href="urunler.html?kategori=kara-av-malzemeleri">Ürünlere göz atın</a>
+          <a class="dugme dugme--vurgu" href="/urunler/kara-av-malzemeleri">Ürünlere göz atın</a>
         </div>
       </div>
     </section>
@@ -344,13 +344,13 @@
       <nav aria-label="Alt bilgi kategoriler">
         <h2>Kategoriler</h2>
         <ul>
-          <li><a href="urunler.html?kategori=av-tufekleri">Av Tüfekleri</a></li>
-          <li><a href="urunler.html?kategori=av-fisekleri">Av Fişekleri</a></li>
-          <li><a href="urunler.html?kategori=kara-av-malzemeleri">Kara Av Malzemeleri</a></li>
-          <li><a href="urunler.html?kategori=balik-av-malzemeleri">Balık Av Malzemeleri</a></li>
-          <li><a href="urunler.html?kategori=kamp-malzemeleri">Kamp Malzemeleri</a></li>
-          <li><a href="urunler.html?kategori=outdoor-giyim">Outdoor Giyim</a></li>
-          <li><a href="urunler.html?kategori=optik-elektronik">Optik - Elektronik</a></li>
+          <li><a href="/urunler/av-tufekleri">Av Tüfekleri</a></li>
+          <li><a href="/urunler/av-fisekleri">Av Fişekleri</a></li>
+          <li><a href="/urunler/kara-av-malzemeleri">Kara Av Malzemeleri</a></li>
+          <li><a href="/urunler/balik-av-malzemeleri">Balık Av Malzemeleri</a></li>
+          <li><a href="/urunler/kamp-malzemeleri">Kamp Malzemeleri</a></li>
+          <li><a href="/urunler/outdoor-giyim">Outdoor Giyim</a></li>
+          <li><a href="/urunler/optik-elektronik">Optik - Elektronik</a></li>
         </ul>
       </nav>
       <nav aria-label="Kurumsal">
@@ -358,9 +358,9 @@
         <ul>
           <li><a href="#neden">Hakkımızda</a></li>
           <li><a href="#iletisim">İletişim</a></li>
-          <li><a href="kvkk.html">KVKK Aydınlatma Metni</a></li>
-          <li><a href="cerez-politikasi.html">Çerez Politikası</a></li>
-          <li><a href="gizlilik-politikasi.html">Gizlilik Politikası</a></li>
+          <li><a href="/kvkk">KVKK Aydınlatma Metni</a></li>
+          <li><a href="/cerez-politikasi">Çerez Politikası</a></li>
+          <li><a href="/gizlilik-politikasi">Gizlilik Politikası</a></li>
           <li><button class="metin-dugme" type="button" data-cerez-ac>Çerez tercihlerini değiştir</button></li>
         </ul>
       </nav>

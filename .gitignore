@@ -10,3 +10,5 @@ Thumbs.db
 supabase/.temp/
 supabase/.branches/
 supabase/
+
+dist/

@@ -24,6 +24,16 @@
     while (e.firstChild) e.removeChild(e.firstChild);
   }
 
+  function kategoriAdresi(slug) {
+    return "/urunler/" + encodeURIComponent(slug);
+  }
+
+  function yolParcasi(onek) {
+    var m = window.location.pathname.match(new RegExp("^/" + onek + "/([^/]+?)(?:\\.html)?/?$"));
+    if (!m) return null;
+    try { return decodeURIComponent(m[1]); } catch (e) { return ""; }
+  }
+
   function trSirala(a, b) {
     return a.localeCompare(b, "tr");
   }
@@ -99,7 +109,7 @@
   function gorselKutusu(urun, boyut) {
     if (gorselGecerli(urun.gorsel)) {
       var img = document.createElement("img");
-      img.setAttribute("src", urun.gorsel);
+      img.setAttribute("src", "/" + urun.gorsel);
       img.setAttribute("width", boyut);
       img.setAttribute("height", boyut);
       img.setAttribute("alt", urun.ad);
@@ -110,7 +120,7 @@
   }
 
   function urunKart(u) {
-    var yol = "urun.html?urun=" + encodeURIComponent(u.slug);
+    var yol = "/urun/" + encodeURIComponent(u.slug);
     var li = olustur("li", "urun-kart");
     li.setAttribute("data-urun", u.slug);
     if (u.kategoriler) li.setAttribute("data-kategori", u.kategoriler.slug);
@@ -165,7 +175,7 @@
     bosalt(ol);
     var ilk = olustur("li");
     var a0 = olustur("a", "", "Ana sayfa");
-    a0.setAttribute("href", "index.html");
+    a0.setAttribute("href", "/");
     ilk.appendChild(a0);
     ol.appendChild(ilk);
     parcalar.forEach(function (p, i) {
@@ -193,7 +203,7 @@
       kap.appendChild(b);
     } else {
       var a = olustur("a", "dugme dugme--koyu", "Tüm ürünlere dön");
-      a.setAttribute("href", "urunler.html");
+      a.setAttribute("href", "/urunler");
       kap.appendChild(a);
     }
   }
@@ -221,7 +231,8 @@
     function durumOku() {
       var p = new URLSearchParams(window.location.search);
       var d = { kategori: null, kategoriGecersiz: false, marka: null, ara: "", sayfa: 1, sirala: "ad" };
-      var k = p.get("kategori");
+      var k = yolParcasi("urunler");
+      if (k === null) k = p.get("kategori");
       if (k !== null) {
         if (SLUG.test(k)) d.kategori = k; else d.kategoriGecersiz = true;
       }
@@ -236,12 +247,11 @@
 
     function adres(d) {
       var q = [];
-      if (d.kategori) q.push("kategori=" + encodeURIComponent(d.kategori));
       if (d.marka) q.push("marka=" + encodeURIComponent(d.marka));
       if (d.ara) q.push("ara=" + encodeURIComponent(d.ara));
       if (d.sirala !== "ad") q.push("sirala=" + d.sirala);
       if (d.sayfa > 1) q.push("sayfa=" + d.sayfa);
-      return "urunler.html" + (q.length ? "?" + q.join("&") : "");
+      return (d.kategori ? kategoriAdresi(d.kategori) : "/urunler") + (q.length ? "?" + q.join("&") : "");
     }
 
     function git(d, degistir) {
@@ -259,7 +269,7 @@
     function agacCiz(t) {
       bosalt(agacKap);
       var tum = olustur("a", "agac__tum", "Tüm ürünler");
-      tum.setAttribute("href", "urunler.html");
+      tum.setAttribute("href", "/urunler");
       tum.setAttribute("data-agac", "");
       agacKap.appendChild(tum);
 
@@ -267,7 +277,7 @@
         var li = olustur("li");
         var alt = t.cocuk[k.id];
         var a = olustur("a", "", k.ad);
-        a.setAttribute("href", "urunler.html?kategori=" + encodeURIComponent(k.slug));
+        a.setAttribute("href", kategoriAdresi(k.slug));
         a.setAttribute("data-agac", k.slug);
         if (alt && alt.length) {
           var det = olustur("details");
@@ -401,7 +411,7 @@
         var secili = d.kategori ? t.slug[d.kategori] : null;
         if (d.kategoriGecersiz || (d.kategori && !secili)) {
           agacIsaretle(t, null);
-          ekmekYaz([{ ad: "Ürünler", href: "urunler.html" }, { ad: "Kategori bulunamadı" }]);
+          ekmekYaz([{ ad: "Ürünler", href: "/urunler" }, { ad: "Kategori bulunamadı" }]);
           baslikEl.textContent = "Kategori bulunamadı";
           meta("Kategori bulunamadı", "İstediğiniz kategori bulunamadı.");
           bosalt(liste);
@@ -416,9 +426,9 @@
         var ids = secili ? altlar(t, secili) : null;
 
         var yol = secili ? yolu(t, secili) : [];
-        var parcalar = [{ ad: "Ürünler", href: "urunler.html" }];
+        var parcalar = [{ ad: "Ürünler", href: "/urunler" }];
         yol.forEach(function (k) {
-          parcalar.push({ ad: k.ad, href: "urunler.html?kategori=" + encodeURIComponent(k.slug) });
+          parcalar.push({ ad: k.ad, href: kategoriAdresi(k.slug) });
         });
         if (d.ara) parcalar.push({ ad: "Arama sonuçları" });
         ekmekYaz(parcalar);
@@ -481,6 +491,11 @@
       });
     }
 
+    function yeniKategori(u) {
+      var m = u.pathname.match(/^\/urunler\/([^/]+)$/);
+      return m && SLUG.test(m[1]) ? m[1] : null;
+    }
+
     function tikla(e) {
       if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       var a = e.target.closest("a");
@@ -500,7 +515,7 @@
         var u = new URL(a.href, window.location.href);
         var p = u.searchParams;
         var yeni = {
-          kategori: p.get("kategori") && SLUG.test(p.get("kategori")) ? p.get("kategori") : null,
+          kategori: yeniKategori(u),
           marka: p.get("marka") && SLUG.test(p.get("marka")) ? p.get("marka") : null,
           ara: aramaTemizle(p.get("ara")),
           sayfa: parseInt(p.get("sayfa"), 10) || 1,
@@ -549,7 +564,7 @@
     var kap = document.getElementById("urun-detay");
     var benzer = document.getElementById("benzer");
     var benzerListe = document.getElementById("benzer-liste");
-    var slug = new URLSearchParams(window.location.search).get("urun");
+    var slug = yolParcasi("urun");
 
     function bulunamadi(mesaj, yeniden) {
       kap.hidden = true;
@@ -582,9 +597,9 @@
 
         var kat = u.kategori_id != null ? t.id[u.kategori_id] : null;
         var yol = kat ? yolu(t, kat) : [];
-        var parcalar = [{ ad: "Ürünler", href: "urunler.html" }];
+        var parcalar = [{ ad: "Ürünler", href: "/urunler" }];
         yol.forEach(function (k) {
-          parcalar.push({ ad: k.ad, href: "urunler.html?kategori=" + encodeURIComponent(k.slug) });
+          parcalar.push({ ad: k.ad, href: kategoriAdresi(k.slug) });
         });
         parcalar.push({ ad: u.ad });
         ekmekYaz(parcalar);
@@ -605,7 +620,7 @@
         var katLink = document.getElementById("detay-kategori");
         if (u.kategoriler) {
           katLink.textContent = u.kategoriler.ad;
-          katLink.setAttribute("href", "urunler.html?kategori=" + encodeURIComponent(u.kategoriler.slug));
+          katLink.setAttribute("href", kategoriAdresi(u.kategoriler.slug));
         } else {
           katLink.parentNode.hidden = true;
         }
